@@ -4,7 +4,7 @@ This code example shows how to generate a 32-byte hash value, or message digest,
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce240759-crypto-sha)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDA3NTkiLCJTcGVjIE51bWJlciI6IjAwMi00MDc1OSIsIkRvYyBUaXRsZSI6IlBETDogQ3J5cHRvZ3JhcGh5IFNIQSBkZW1vbnN0cmF0aW9uIiwicmlkIjoia29qaS5taXp1bW90b0BpbmZpbmVvbi5jb20iLCJEb2MgdmVyc2lvbiI6IjIuMi4wIiwiRG9jIExhbmd1YWdlIjoiRW5nbGlzaCIsIkRvYyBEaXZpc2lvbiI6Ik1DRCIsIkRvYyBCVSI6IkFVVE8iLCJEb2MgRmFtaWx5IjoiQVVUTyBNQ1UifQ==)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDA3NTkiLCJTcGVjIE51bWJlciI6IjAwMi00MDc1OSIsIkRvYyBUaXRsZSI6IlBETDogQ3J5cHRvZ3JhcGh5IFNIQSBkZW1vbnN0cmF0aW9uIiwicmlkIjoia29qaS5taXp1bW90b0BpbmZpbmVvbi5jb20iLCJEb2MgdmVyc2lvbiI6IjIuMy4wIiwiRG9jIExhbmd1YWdlIjoiRW5nbGlzaCIsIkRvYyBEaXZpc2lvbiI6Ik1DRCIsIkRvYyBCVSI6IkFVVE8iLCJEb2MgRmFtaWx5IjoiQVVUTyBNQ1UifQ==)
 
 ## Requirements
 
@@ -269,6 +269,7 @@ Document title: *CE240759* – *PDL: Cryptography SHA demonstration*
  2.0.0   | Updated to support ModusToolbox&trade; software v3.4
  2.1.0   | Added support for KIT_T2G_C-2D-4M_LITE, KIT_T2G-B-H_EVK and KIT_T2G-B-H_LITE
  2.2.0   | Added support for KIT_T2G_B-H-16M_LITE, and support ModusToolbox&trade; software v3.7 
+ 2.3.0   | Updated design.modus of the KIT_T2G_B-H-16M_LITE and KIT_T2G_C-2D-4M_LITE for addressing CLK warning      |
  <br>
 
 All referenced product or service names and trademarks are the property of their respective owners.
