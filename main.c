@@ -187,7 +187,9 @@ int main(void)
     /* Enable the Crypto block. */
     Cy_Crypto_Core_Enable(CRYPTO);
 
+#if defined (CY_DEVICE_TVIIBH8M)
     SCB_DisableDCache();
+#endif
 
     for (;;)
     {
